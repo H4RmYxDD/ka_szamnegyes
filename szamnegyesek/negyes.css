@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+td {
+  width: 80px;
+  height: 80px;
+  border: 2px solid #444;
+  font-size: 2.2rem;
+}
+.controls {
+  margin: 20px;
+}
+button {
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  margin: 6px;
+  cursor: pointer;
+}
+#reset {
+  background: #e74c3c;
+  color: white;
+}

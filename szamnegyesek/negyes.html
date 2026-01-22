@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <title>2×2 növelős játék</title>
+    <link rel="stylesheet" href="negyes.css" />
+    <script src="negyes.js" defer></script>
+  </head>
+  <body>
+    <h1>2×2-es növelős játék</h1>
+
+    <table id="board">
+      <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+      </tr>
+    </table>
+
+    <div class="controls">
+      <button onclick="increment(0)">A</button>
+      <button onclick="increment(1)">B</button>
+      <button onclick="increment(2)">C</button>
+      <button onclick="increment(3)">D</button>
+      <button id="reset" onclick="resetBoard()">Nullázás</button>
+    </div>
+  </body>
+</html>
